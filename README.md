@@ -1,5 +1,10 @@
 # Luma Ambient
 
+> [!IMPORTANT]
+> **Free Palestine 🇵🇸**
+>
+> **This project is no longer maintained** because of Spotify’s involvement with Israel. No further updates, bug fixes or support are planned.
+
 A focused Spotify desktop interface for Spicetify, built around Material 3 surfaces, Material Symbols transport icons, and an artwork-reactive color system when paired with Luma Lyrics.
 
 Luma Ambient is a standalone Spicetify theme with built-in, automatically applied CSS styling for the separate Luma Lyrics extension.
